@@ -1,5 +1,3 @@
-# Using monzo-python in an OAuth application
-
 The access token given in the Monzo Developer Playground will expire after a short period of a few hours.
 For applications integrating monzo-python which need access to the Monzo API for longer periods, you will need to use a OAuth session.
 
